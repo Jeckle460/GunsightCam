@@ -1,0 +1,431 @@
+<?xml version="1.0" ?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<CubeBlocks>
+		<Definition xsi:type="MyObjectBuilder_CameraBlockDefinition"> <!--ShermanSight-->
+            <Id>
+                <TypeId>CameraBlock</TypeId>
+                <SubtypeId>GunsightCam</SubtypeId>
+            </Id>
+            <DisplayName>GunsightCam</DisplayName>
+            <Description>A WW2 Gunsight</Description>
+            <Icon>Textures\GUI\Icons\Cubes\GunsightCam.dds</Icon>
+            <CubeSize>Small</CubeSize>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Small\GunsightCam.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="Computer" Count="3" />
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="BulletproofGlass" Count="2" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <IsStandAlone>false</IsStandAlone>
+            <HasPhysics>false</HasPhysics>
+            <BlockPairName>GunsightCam</BlockPairName>
+            <BuildTimeSeconds>6</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <ResourceSinkGroup>Utility</ResourceSinkGroup>
+            <RequiredPowerInput>0.00003</RequiredPowerInput>
+            <OverlayTexture>Textures\GUI\Icons\Screens\Default_Overlay.dds</OverlayTexture>
+            <MinFov>0.03</MinFov>
+            <MaxFov>0.8</MaxFov>
+            <Public>true</Public>
+            <DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
+            <DamagedSound>ParticleElectrical</DamagedSound>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <DestroyEffect>BlockDestroyed_Small</DestroyEffect>
+            <DestroySound>PoofExplosionCat1</DestroySound>
+            <PCU>25</PCU>
+            <IsAirTight>false</IsAirTight>
+            <BlockVariants>
+				<BlockVariant>
+					<TypeId>CameraBlock</TypeId>
+					<SubtypeId>GunsightCam_Down</SubtypeId>
+				</BlockVariant>
+                <BlockVariant>
+					<TypeId>CameraBlock</TypeId>
+					<SubtypeId>GunsightCam_Left</SubtypeId>
+				</BlockVariant>
+                <BlockVariant>
+					<TypeId>CameraBlock</TypeId>
+					<SubtypeId>GunsightCam_Right</SubtypeId>
+				</BlockVariant>
+                <BlockVariant>
+					<TypeId>CameraBlock</TypeId>
+					<SubtypeId>GunsightCam_Up</SubtypeId>
+				</BlockVariant>
+			</BlockVariants>
+        </Definition>
+        <Definition xsi:type="MyObjectBuilder_CameraBlockDefinition"> <!--ShermanSightDown-->
+            <Id>
+                <TypeId>CameraBlock</TypeId>
+                <SubtypeId>GunsightCam_Down</SubtypeId>
+            </Id>
+            <DisplayName>GunsightCam Down</DisplayName>
+            <Description>A WW2 Gunsight</Description>
+            <Icon>Textures\GUI\Icons\Cubes\GunsightCam.dds</Icon>
+            <CubeSize>Small</CubeSize>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="0" y="-0.175" z="0" />
+            <Model>Models\Cubes\Small\GunsightCam.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="Computer" Count="3" />
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="BulletproofGlass" Count="2" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <IsStandAlone>false</IsStandAlone>
+            <HasPhysics>false</HasPhysics>
+            <BlockPairName>GunsightCam_Down</BlockPairName>
+            <BuildTimeSeconds>6</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <ResourceSinkGroup>Utility</ResourceSinkGroup>
+            <RequiredPowerInput>0.00003</RequiredPowerInput>
+            <OverlayTexture>Textures\GUI\Icons\Screens\Default_Overlay.dds</OverlayTexture>
+            <MinFov>0.03</MinFov>
+            <MaxFov>0.8</MaxFov>
+            <Public>true</Public>
+            <DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
+            <DamagedSound>ParticleElectrical</DamagedSound>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <DestroyEffect>BlockDestroyed_Small</DestroyEffect>
+            <DestroySound>PoofExplosionCat1</DestroySound>
+            <PCU>25</PCU>
+            <IsAirTight>false</IsAirTight>
+        </Definition>
+        <Definition xsi:type="MyObjectBuilder_CameraBlockDefinition"> <!--ShermanSightLeft-->
+            <Id>
+                <TypeId>CameraBlock</TypeId>
+                <SubtypeId>GunsightCam_Left</SubtypeId>
+            </Id>
+            <DisplayName>GunsightCam Left</DisplayName>
+            <Description>A WW2 Gunsight</Description>
+            <Icon>Textures\GUI\Icons\Cubes\GunsightCam.dds</Icon>
+            <CubeSize>Small</CubeSize>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="-0.175" y="0" z="0" />
+            <Model>Models\Cubes\Small\GunsightCam.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="Computer" Count="3" />
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="BulletproofGlass" Count="2" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <IsStandAlone>false</IsStandAlone>
+            <HasPhysics>false</HasPhysics>
+            <BlockPairName>GunsightCam_Left</BlockPairName>
+            <BuildTimeSeconds>6</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <ResourceSinkGroup>Utility</ResourceSinkGroup>
+            <RequiredPowerInput>0.00003</RequiredPowerInput>
+            <OverlayTexture>Textures\GUI\Icons\Screens\Default_Overlay.dds</OverlayTexture>
+            <MinFov>0.03</MinFov>
+            <MaxFov>0.8</MaxFov>
+            <Public>true</Public>
+            <DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
+            <DamagedSound>ParticleElectrical</DamagedSound>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <DestroyEffect>BlockDestroyed_Small</DestroyEffect>
+            <DestroySound>PoofExplosionCat1</DestroySound>
+            <PCU>25</PCU>
+            <IsAirTight>false</IsAirTight>
+        </Definition>
+        <Definition xsi:type="MyObjectBuilder_CameraBlockDefinition"> <!--ShermanSightRight-->
+            <Id>
+                <TypeId>CameraBlock</TypeId>
+                <SubtypeId>GunsightCam_Right</SubtypeId>
+            </Id>
+            <DisplayName>GunsightCam Right</DisplayName>
+            <Description>A WW2 Gunsight</Description>
+            <Icon>Textures\GUI\Icons\Cubes\GunsightCam.dds</Icon>
+            <CubeSize>Small</CubeSize>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="0.175" y="0" z="0" />
+            <Model>Models\Cubes\Small\GunsightCam.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="Computer" Count="3" />
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="BulletproofGlass" Count="2" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <IsStandAlone>false</IsStandAlone>
+            <HasPhysics>false</HasPhysics>
+            <BlockPairName>GunsightCam_Right</BlockPairName>
+            <BuildTimeSeconds>6</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <ResourceSinkGroup>Utility</ResourceSinkGroup>
+            <RequiredPowerInput>0.00003</RequiredPowerInput>
+            <OverlayTexture>Textures\GUI\Icons\Screens\Default_Overlay.dds</OverlayTexture>
+            <MinFov>0.03</MinFov>
+            <MaxFov>0.8</MaxFov>
+            <Public>true</Public>
+            <DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
+            <DamagedSound>ParticleElectrical</DamagedSound>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <DestroyEffect>BlockDestroyed_Small</DestroyEffect>
+            <DestroySound>PoofExplosionCat1</DestroySound>
+            <PCU>25</PCU>
+            <IsAirTight>false</IsAirTight>
+        </Definition>
+        <Definition xsi:type="MyObjectBuilder_CameraBlockDefinition"> <!--ShermanSightUp-->
+            <Id>
+                <TypeId>CameraBlock</TypeId>
+                <SubtypeId>GunsightCam_Up</SubtypeId>
+            </Id>
+            <DisplayName>GunsightCam Up</DisplayName>
+            <Description>A WW2 Gunsight</Description>
+            <Icon>Textures\GUI\Icons\Cubes\GunsightCam.dds</Icon>
+            <CubeSize>Small</CubeSize>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="0" y="0.175" z="0" />
+            <Model>Models\Cubes\Small\GunsightCam.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="Computer" Count="3" />
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="BulletproofGlass" Count="2" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <IsStandAlone>false</IsStandAlone>
+            <HasPhysics>false</HasPhysics>
+            <BlockPairName>GunsightCam_Up</BlockPairName>
+            <BuildTimeSeconds>6</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <ResourceSinkGroup>Utility</ResourceSinkGroup>
+            <RequiredPowerInput>0.00003</RequiredPowerInput>
+            <OverlayTexture>Textures\GUI\Icons\Screens\Default_Overlay.dds</OverlayTexture>
+            <MinFov>0.03</MinFov>
+            <MaxFov>0.8</MaxFov>
+            <Public>true</Public>
+            <DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
+            <DamagedSound>ParticleElectrical</DamagedSound>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <DestroyEffect>BlockDestroyed_Small</DestroyEffect>
+            <DestroySound>PoofExplosionCat1</DestroySound>
+            <PCU>25</PCU>
+            <IsAirTight>false</IsAirTight>
+        </Definition>
+        <Definition xsi:type="MyObjectBuilder_CameraBlockDefinition"> <!--ShermanSightOffset-->
+            <Id>
+                <TypeId>CameraBlock</TypeId>
+                <SubtypeId>GunsightCam_Offset</SubtypeId>
+            </Id>
+            <DisplayName>GunsightCam Offset</DisplayName>
+            <Description>A WW2 Gunsight</Description>
+            <Icon>Textures\GUI\Icons\Cubes\GunsightCam.dds</Icon>
+            <CubeSize>Small</CubeSize>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="0" y="0" z="0.25" />
+            <Model>Models\Cubes\Small\GunsightCam.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="Computer" Count="3" />
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="BulletproofGlass" Count="2" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <IsStandAlone>false</IsStandAlone>
+            <HasPhysics>false</HasPhysics>
+            <BlockPairName>GunsightCam_Offset</BlockPairName>
+            <BuildTimeSeconds>6</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <ResourceSinkGroup>Utility</ResourceSinkGroup>
+            <RequiredPowerInput>0.00003</RequiredPowerInput>
+            <OverlayTexture>Textures\GUI\Icons\Screens\Default_Overlay.dds</OverlayTexture>
+            <MinFov>0.03</MinFov>
+            <MaxFov>0.8</MaxFov>
+            <Public>true</Public>
+            <DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
+            <DamagedSound>ParticleElectrical</DamagedSound>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <DestroyEffect>BlockDestroyed_Small</DestroyEffect>
+            <DestroySound>PoofExplosionCat1</DestroySound>
+            <PCU>25</PCU>
+            <IsAirTight>false</IsAirTight>
+            <BlockVariants>
+				<BlockVariant>
+					<TypeId>CameraBlock</TypeId>
+					<SubtypeId>GunsightCam_OffsetDown</SubtypeId>
+				</BlockVariant>
+                <BlockVariant>
+					<TypeId>CameraBlock</TypeId>
+					<SubtypeId>GunsightCam_OffsetLeft</SubtypeId>
+				</BlockVariant>
+                <BlockVariant>
+					<TypeId>CameraBlock</TypeId>
+					<SubtypeId>GunsightCam_OffsetRight</SubtypeId>
+				</BlockVariant>
+                <BlockVariant>
+					<TypeId>CameraBlock</TypeId>
+					<SubtypeId>GunsightCam_OffsetUp</SubtypeId>
+				</BlockVariant>
+			</BlockVariants>
+        </Definition>
+        <Definition xsi:type="MyObjectBuilder_CameraBlockDefinition"> <!--ShermanSightOffsetDown-->
+            <Id>
+                <TypeId>CameraBlock</TypeId>
+                <SubtypeId>GunsightCam_OffsetDown</SubtypeId>
+            </Id>
+            <DisplayName>GunsightCam OffsetDown</DisplayName>
+            <Description>A WW2 Gunsight</Description>
+            <Icon>Textures\GUI\Icons\Cubes\GunsightCam.dds</Icon>
+            <CubeSize>Small</CubeSize>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="0" y="-0.175" z="0.25" />
+            <Model>Models\Cubes\Small\GunsightCam.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="Computer" Count="3" />
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="BulletproofGlass" Count="2" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <IsStandAlone>false</IsStandAlone>
+            <HasPhysics>false</HasPhysics>
+            <BlockPairName>GunsightCam_OffsetDown</BlockPairName>
+            <BuildTimeSeconds>6</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <ResourceSinkGroup>Utility</ResourceSinkGroup>
+            <RequiredPowerInput>0.00003</RequiredPowerInput>
+            <OverlayTexture>Textures\GUI\Icons\Screens\Default_Overlay.dds</OverlayTexture>
+            <MinFov>0.03</MinFov>
+            <MaxFov>0.8</MaxFov>
+            <Public>true</Public>
+            <DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
+            <DamagedSound>ParticleElectrical</DamagedSound>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <DestroyEffect>BlockDestroyed_Small</DestroyEffect>
+            <DestroySound>PoofExplosionCat1</DestroySound>
+            <PCU>25</PCU>
+            <IsAirTight>false</IsAirTight>
+        </Definition>
+        <Definition xsi:type="MyObjectBuilder_CameraBlockDefinition"> <!--ShermanSightOffsetLeft-->
+            <Id>
+                <TypeId>CameraBlock</TypeId>
+                <SubtypeId>GunsightCam_OffsetLeft</SubtypeId>
+            </Id>
+            <DisplayName>GunsightCam OffsetLeft</DisplayName>
+            <Description>A WW2 Gunsight</Description>
+            <Icon>Textures\GUI\Icons\Cubes\GunsightCam.dds</Icon>
+            <CubeSize>Small</CubeSize>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="-0.175" y="0" z="0.25" />
+            <Model>Models\Cubes\Small\GunsightCam.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="Computer" Count="3" />
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="BulletproofGlass" Count="2" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <IsStandAlone>false</IsStandAlone>
+            <HasPhysics>false</HasPhysics>
+            <BlockPairName>GunsightCam_OffsetLeft</BlockPairName>
+            <BuildTimeSeconds>6</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <ResourceSinkGroup>Utility</ResourceSinkGroup>
+            <RequiredPowerInput>0.00003</RequiredPowerInput>
+            <OverlayTexture>Textures\GUI\Icons\Screens\Default_Overlay.dds</OverlayTexture>
+            <MinFov>0.03</MinFov>
+            <MaxFov>0.8</MaxFov>
+            <Public>true</Public>
+            <DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
+            <DamagedSound>ParticleElectrical</DamagedSound>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <DestroyEffect>BlockDestroyed_Small</DestroyEffect>
+            <DestroySound>PoofExplosionCat1</DestroySound>
+            <PCU>25</PCU>
+            <IsAirTight>false</IsAirTight>
+        </Definition>
+        <Definition xsi:type="MyObjectBuilder_CameraBlockDefinition"> <!--ShermanSightOffsetRight-->
+            <Id>
+                <TypeId>CameraBlock</TypeId>
+                <SubtypeId>GunsightCam_OffsetRight</SubtypeId>
+            </Id>
+            <DisplayName>GunsightCam OffsetRight</DisplayName>
+            <Description>A WW2 Gunsight</Description>
+            <Icon>Textures\GUI\Icons\Cubes\GunsightCam.dds</Icon>
+            <CubeSize>Small</CubeSize>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="0.175" y="0" z="0.25" />
+            <Model>Models\Cubes\Small\GunsightCam.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="Computer" Count="3" />
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="BulletproofGlass" Count="2" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <IsStandAlone>false</IsStandAlone>
+            <HasPhysics>false</HasPhysics>
+            <BlockPairName>GunsightCam_OffsetRight</BlockPairName>
+            <BuildTimeSeconds>6</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <ResourceSinkGroup>Utility</ResourceSinkGroup>
+            <RequiredPowerInput>0.00003</RequiredPowerInput>
+            <OverlayTexture>Textures\GUI\Icons\Screens\Default_Overlay.dds</OverlayTexture>
+            <MinFov>0.03</MinFov>
+            <MaxFov>0.8</MaxFov>
+            <Public>true</Public>
+            <DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
+            <DamagedSound>ParticleElectrical</DamagedSound>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <DestroyEffect>BlockDestroyed_Small</DestroyEffect>
+            <DestroySound>PoofExplosionCat1</DestroySound>
+            <PCU>25</PCU>
+            <IsAirTight>false</IsAirTight>
+        </Definition>
+        <Definition xsi:type="MyObjectBuilder_CameraBlockDefinition"> <!--ShermanSightOffsetUp-->
+            <Id>
+                <TypeId>CameraBlock</TypeId>
+                <SubtypeId>GunsightCam_OffsetUp</SubtypeId>
+            </Id>
+            <DisplayName>GunsightCam OffsetUp</DisplayName>
+            <Description>A WW2 Gunsight</Description>
+            <Icon>Textures\GUI\Icons\Cubes\GunsightCam.dds</Icon>
+            <CubeSize>Small</CubeSize>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="0" y="0.175" z="0.25" />
+            <Model>Models\Cubes\Small\GunsightCam.mwm</Model>
+            <Components>
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="Computer" Count="3" />
+                <Component Subtype="SteelPlate" Count="2" />
+                <Component Subtype="BulletproofGlass" Count="2" />
+            </Components>
+            <CriticalComponent Subtype="Computer" Index="0" />
+            <IsStandAlone>false</IsStandAlone>
+            <HasPhysics>false</HasPhysics>
+            <BlockPairName>GunsightCam_OffsetUp</BlockPairName>
+            <BuildTimeSeconds>6</BuildTimeSeconds>
+            <EdgeType>Light</EdgeType>
+            <ResourceSinkGroup>Utility</ResourceSinkGroup>
+            <RequiredPowerInput>0.00003</RequiredPowerInput>
+            <OverlayTexture>Textures\GUI\Icons\Screens\Default_Overlay.dds</OverlayTexture>
+            <MinFov>0.03</MinFov>
+            <MaxFov>0.8</MaxFov>
+            <Public>true</Public>
+            <DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
+            <DamagedSound>ParticleElectrical</DamagedSound>
+            <EmissiveColorPreset>Default</EmissiveColorPreset>
+            <DestroyEffect>BlockDestroyed_Small</DestroyEffect>
+            <DestroySound>PoofExplosionCat1</DestroySound>
+            <PCU>25</PCU>
+            <IsAirTight>false</IsAirTight>
+        </Definition>
+	</CubeBlocks>
+</Definitions>
